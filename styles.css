@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "roboto", "Times New Roman";
+  height: 100vh;
+}
+nav,
+.first,
+footer {
+  background-color: #1f2937;
+}
+.header {
+  font-size: 24px;
+  color: #f9faf8;
+}
+h1 {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+  width: 50%;
+}
+.first_text {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+h2 {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+  text-align: center;
+  padding: 48px 0px;
+}
+.third {
+  background-color: #e5e7eb;
+}
+.quote {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300 !important;
+}
+button,
+.bluezone {
+  background-color: #3882f6;
+}
+a {
+  text-decoration: none;
+  color: #e5e7eb;
+}
+ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+.main_nav {
+  width: 70%;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 24px 0px 160px 0px;
+  margin: 0 auto;
+}
+.main_first {
+  width: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding-bottom: 160px;
+}
+.lol {
+  height: 300px;
+  width: auto;
+}
+.main_square {
+  width: 60%;
+  display: flex;
+  justify-content: space-between;
+  gap: 52px;
+  padding-bottom: 72px;
+  margin: 0 auto;
+}
+.square {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  width: 130px;
+  align-items: center;
+  text-align: center;
+}
+.square > img {
+  border: #3882f6 4px solid;
+  border-radius: 16px;
+  margin-bottom: 12px;
+}
+.main_third {
+  width: 60%;
+  margin: 0 auto;
+  padding: 100px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.thor {
+  align-self: flex-end;
+  font-weight: bold;
+  font-size: 24px;
+}
+.main_fourth {
+  width: 70%;
+  margin: 0 auto;
+  padding: 100px 0px;
+  color: white;
+}
+.bluezone {
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-around;
+  padding: 48px;
+}
+.time {
+  font-weight: bold;
+}
+button {
+  color: white;
+  padding: 0 24px;
+  border-radius: 6px;
+  border: white solid 2px;
+}
+.first_left > button {
+  padding: 0 24px;
+  border: #3882f6 solid 10px;
+}
+footer {
+  color: white;
+  text-align: center;
+  padding: 24px 0;
+}
+.first_left {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-right: 75px;
+  align-content: space-between;
+  justify-content: space-between;
+  height: 300px;
+}
