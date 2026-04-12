@@ -75,7 +75,7 @@ ul {
   width: auto;
 }
 .main_square {
-  width: 60%;
+  width: 55%;
   display: flex;
   justify-content: space-between;
   gap: 52px;
@@ -96,7 +96,7 @@ ul {
   margin-bottom: 12px;
 }
 .main_third {
-  width: 60%;
+  width: 55%;
   margin: 0 auto;
   padding: 100px 0px;
   display: flex;
